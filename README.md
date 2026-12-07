@@ -4,7 +4,7 @@
 
 # 4zero4! // Fundação
 
-***Website oficial da banda desenvolvido com foco em presença digital e identidade pela Lucas Code***
+**Website oficial da banda desenvolvido com foco em presença digital e identidade pela Lucas Code**
 
 [![Status](https://img.shields.io/badge/status-em%20produção-e8e4de?style=flat-square&labelColor=10b981&color=1c1b2e)]()&nbsp;
 [![Produto](https://img.shields.io/badge/produto-website-e8e4de?style=flat-square&labelColor=3437e6&color=1c1b2e)]()&nbsp;
