@@ -9,7 +9,7 @@
 [![Status](https://img.shields.io/badge/status-em%20produção-e8e4de?style=flat-square&labelColor=10b981&color=1c1b2e)]()&nbsp;
 [![Produto](https://img.shields.io/badge/produto-website-e8e4de?style=flat-square&labelColor=3437e6&color=1c1b2e)]()&nbsp;
 [![Finalidade](https://img.shields.io/badge/finalidade-freelance-e8e4de?style=flat-square&labelColor=FF69B4&color=1c1b2e)]()&nbsp;
-[![Licença](https://img.shields.io/badge/licença-personalizada-e8e4de?style=flat-square&labelColor=ef4444&color=1c1b2e)](./LICENSE)
+[![Licença](https://img.shields.io/badge/licença-personalizada-e8e4de?style=flat-square&labelColor=ef4444&color=1c1b2e)](./LICENSE)&nbsp;
 ![GitHub Repo stars](https://img.shields.io/github/stars/lvcascouto/4zero4?style=social)
 
 </div>
@@ -20,6 +20,8 @@
   <a href="#tecnologias">Tecnologias</a>&nbsp;&nbsp;|&nbsp;
   <a href="#estrutura">Estrutura</a>
 </p>
+
+<br>
 
 ## PROJETO
 
@@ -50,7 +52,7 @@ A implementação também contempla recursos como galeria de fotos, apresentaç�
 | CSS3 | Estilos, variáveis globais, CSS Nesting e animações |
 | JavaScript ES6+ | Implementação das interações da interface |
 | Formspree | Integração do formulário de contato |
-| Git/Github | Versionamento de código |
+| Git/GitHub | Versionamento de código |
 | Vercel | Hospedagem e publicação do projeto |
 
 ## ESTRUTURA
