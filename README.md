@@ -10,7 +10,7 @@
 [![Produto](https://img.shields.io/badge/produto-website-e8e4de?style=flat-square&labelColor=3437e6&color=1c1b2e)]()&nbsp;
 [![Finalidade](https://img.shields.io/badge/finalidade-freelance-e8e4de?style=flat-square&labelColor=FF69B4&color=1c1b2e)]()&nbsp;
 [![Licença](https://img.shields.io/badge/licença-personalizada-e8e4de?style=flat-square&labelColor=ef4444&color=1c1b2e)](./LICENSE)
-![GitHub Repo stars](https://img.shields.io/github/stars/lucas16716/4zero4?style=social)
+![GitHub Repo stars](https://img.shields.io/github/stars/lvcascouto/4zero4?style=social)
 
 </div>
 
@@ -18,8 +18,7 @@
   <a href="#projeto">Projeto</a>&nbsp;&nbsp;|&nbsp;
   <a href="#funcionalidades">Funcionalidades</a>&nbsp;&nbsp;|&nbsp;
   <a href="#tecnologias">Tecnologias</a>&nbsp;&nbsp;|&nbsp;
-  <a href="#estrutura">Estrutura</a>&nbsp;&nbsp;|&nbsp;
-  <a href="#lucas-code">Autor</a>
+  <a href="#estrutura">Estrutura</a>
 </p>
 
 ## PROJETO
@@ -96,8 +95,6 @@ Veja o arquivo [LICENSE](./LICENSE) para mais detalhes.
 ---
 
 <div align="center">
-
-<a name="lucas-code"></a>
 
 <sub>**`</>` ᴅᴇᴠᴇʟᴏᴘᴇᴅ ʙʏ**</sub><br><br>
 **ʟᴜᴄᴀꜱ ᴄᴏᴅᴇ // ᴡᴇʙ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ ꜱᴛᴜᴅɪᴏ**<br>
