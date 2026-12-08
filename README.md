@@ -15,11 +15,11 @@
 </div>
 
 <p align="center">
-  <a href="#projeto">Projeto</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#funcionalidades">Funcionalidades</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#tecnologias">Tecnologias</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#estrutura">Estrutura</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#autor">Lucas Code</a>
+  <a href="#projeto">Projeto</a>&nbsp;&nbsp;|&nbsp;
+  <a href="#funcionalidades">Funcionalidades</a>&nbsp;&nbsp;|&nbsp;
+  <a href="#tecnologias">Tecnologias</a>&nbsp;&nbsp;|&nbsp;
+  <a href="#estrutura">Estrutura</a>&nbsp;&nbsp;|&nbsp;
+  <a href="#lucas-code">Autor</a>
 </p>
 
 ## PROJETO
@@ -85,8 +85,6 @@ A implementação também contempla recursos como galeria de fotos, apresentaç�
 └── LICENSE                     
 ```
 
----
-
 ## LICENÇA
 
 Este projeto é público exclusivamente para fins de portfólio do desenvolvedor.
@@ -95,10 +93,15 @@ O código, o design, os textos, as imagens, os vídeos e os demais recursos visu
 
 Veja o arquivo [LICENSE](./LICENSE) para mais detalhes.
 
-## AUTOR    
+---
 
-**`</>` ᴅᴇᴠᴇʟᴏᴘᴇᴅ ʙʏ**
+<div align="center">
 
-**ʟᴜᴄᴀꜱ ᴄᴏᴅᴇ // ᴡᴇʙ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ ꜱᴛᴜᴅɪᴏ**  
-[**ᴡᴇʙꜱɪᴛᴇ**](https://lvcascode.com.br) ▪ [**ɪɴꜱᴛᴀɢʀᴀᴍ**](https://instagram.com/lvcascode) ▪ [**ʟɪɴᴋᴇᴅɪɴ**](https://linkedin.com/in/lucascouto-dev)
+<a name="lucas-code"></a>
+
+<sub>**`</>` ᴅᴇᴠᴇʟᴏᴘᴇᴅ ʙʏ**</sub><br><br>
+**ʟᴜᴄᴀꜱ ᴄᴏᴅᴇ // ᴡᴇʙ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ ꜱᴛᴜᴅɪᴏ**<br>
+<sub>ꜱᴛᴜᴅɪᴏ · <a href="https://lvcascode.com.br">lvcascode.com.br</a> &emsp; ɪɴꜱᴛᴀ · <a href="https://instagram.com/lucascode.studio">@lucascode.studio</a> &emsp; ʟɪɴᴋᴇᴅɪɴ · <a href="https://linkedin.com/in/lucascouto-dev">in/lucascouto-dev</a></sub>
+
+</div>
 
